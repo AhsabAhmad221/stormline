@@ -36,7 +36,3 @@ Everything is in `game.js`; `index.html` holds the menus, garage and HUD.
 - **Lighting:** each track's sky is drawn once to an HDR panorama, which also lights the cars.
 - **Motion blur:** worked out per pixel from depth, with each car's own movement taken into account.
 - **Performance:** scenery is instanced, and the resolution drops automatically if the frame rate does.
-
-## Credits
-
-Built with Claude. The graphics techniques were inspired by a reel from [alexmakesz](https://www.instagram.com/p/Dhf_DHNp4dd/). The cars, tracks and signs are original designs.
