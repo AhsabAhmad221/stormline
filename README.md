@@ -2,7 +2,9 @@
 
 An arcade 3D street racer that runs in the browser, built with [three.js](https://threejs.org). Customise a car in the garage, then race seven rivals over three laps through a neon city, a desert canyon or a stormy mountain pass.
 
-## Run it
+**[Play it here](https://ahsabahmad221.github.io/stormline/)**
+
+## Run it on your own computer
 
 There is no build step. The game uses JavaScript modules, so it needs a local web server rather than opening the file directly:
 
@@ -10,7 +12,7 @@ There is no build step. The game uses JavaScript modules, so it needs a local we
 python3 -m http.server 8000
 ```
 
-Then open http://localhost:8000. You need an internet connection, because three.js and the font load from public CDNs.
+Keep that running, then open `localhost:8000` in your browser. The address only works while the server is running. You need an internet connection, because three.js and the font load from public CDNs.
 
 ## Controls
 
